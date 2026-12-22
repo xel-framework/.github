@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/xel-framework/xel/main/docs/images/xel-light.svg" alt="XEL" width="280">
 </picture>
 
-**The open-source roleplay framework for [FasterMP](https://github.com/traidy2222/FasterMP) servers**
+**The open-source roleplay framework for multiplayer servers, written in Luau**
 
 [Documentation](https://xel-framework.github.io/xel/) ·
 [Get XEL](https://github.com/xel-framework/xel/releases/latest) ·
@@ -26,7 +26,6 @@ It is free: if someone sells it to you, get it [here](https://github.com/xel-fra
 | **Open a server** | The [ready-to-play server](https://github.com/xel-framework/xel/blob/main/docs/getting-started/ready-server.md): the city is already set up |
 | **Build your own city** | [Installation](https://github.com/xel-framework/xel/blob/main/docs/getting-started/installation.md), then place banks, shops and garages by walking to them |
 | **Write a script** | The [scripting guide](https://github.com/xel-framework/xel/blob/main/docs/getting-started/scripting.md), one job built step by step |
-| **Move from FiveM** | [Coming from ESX or QBCore](https://github.com/xel-framework/xel/blob/main/docs/from-fivem.md) |
 | **Report a bug** | The [issues](https://github.com/xel-framework/xel/issues) |
 
 ## Take part
@@ -40,4 +39,4 @@ code are all welcome.
 
 Found a security hole? Please follow [SECURITY](https://github.com/xel-framework/xel/blob/main/SECURITY.md) rather than opening an issue.
 
-<sub>XEL is under the [LGPL-3.0-or-later](https://github.com/xel-framework/xel/blob/main/LICENSE). It is not affiliated with FasterMP, nor with the makers of the game.</sub>
+<sub>XEL is under the [LGPL-3.0-or-later](https://github.com/xel-framework/xel/blob/main/LICENSE). It is not affiliated with the platform it runs on, nor with the makers of the game.</sub>
